@@ -1,11 +1,23 @@
-import './Header.css'
-import logo from '../../img/react-core-concepts.png'
-export default function Header() {
-  return (
-    <header>
-      <img src={logo} alt="React Core Concepts" />
-      <h1>React Core Concepts</h1>
-      <p>fundamental React concepts you will need for almost any app are going to build!</p>
-    </header>
-  )
+
+import React from "react";
+
+
+const words = ["Fundamental", "Crucial", "Core"];
+
+function getRandomWord() {
+  return words[Math.floor(Math.random() * words.length)];
 }
+
+export default function Header() {
+const randomWord = getRandomWord();
+
+return (
+    <header>
+    <img src="./assets/react-core-concepts.png" alt="React Logo" />
+    <h1>React Essentials</h1>
+    <p>The {randomWord} React concepts you will need.</p>
+    </header>
+);
+}
+
+
